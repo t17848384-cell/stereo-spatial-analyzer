@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stereo-spatial-analyzer"
+version = "1.0.0"
+description = "Multi-source stereo/binaural spatial audio analysis via STFT-DUET glimpse decomposition, 28-band HRTF cross-spectral matching, listener-yaw spherical kinematics, and 72-azimuth circular Bayesian tracking."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+keywords = [
+    "spatial-audio",
+    "binaural",
+    "hrtf",
+    "sound-source-localization",
+    "duet",
+    "casa",
+    "bayesian-tracking",
+    "dsp",
+    "gcc-phat",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Multimedia :: Sound/Audio :: Analysis",
+    "Topic :: Scientific/Engineering :: Signal Processing",
+]
+dependencies = [
+    "numpy>=1.24",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+]
+
+[project.scripts]
+stereo-spatial-analyzer = "stereo_spatial_analyzer.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+stereo_spatial_analyzer = ["data/*.json"]

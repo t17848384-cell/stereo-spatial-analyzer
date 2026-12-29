@@ -1,0 +1,41 @@
+{
+  "version": "1.0.0",
+  "description": "Multi-source stereo/binaural spatial audio localization configuration",
+  "audio": {
+    "repeated_pulse": true,
+    "binaural_profile": true,
+    "channel_bias_db": 0.0,
+    "sample_rate": 48000,
+    "low_band_hz": [60, 350],
+    "hrtf_core_band_hz": [1600, 3200],
+    "high_band_hz": [3500, 8000],
+    "ild_weight": 0.88,
+    "itd_weight": 0.12,
+    "itd_conflict_ms": 0.12,
+    "center_burst_pan_max": 0.103,
+    "center_burst_rms_min": 0.18,
+    "center_burst_tail_ms": 350.0,
+    "quiet_rms_thresh": 0.0028
+  },
+  "kinematics": {
+    "mode": "aggressive",
+    "coh_min": 0.48,
+    "yaw_span_deg_conservative": 10.0,
+    "yaw_span_deg_aggressive": 8.0,
+    "u_span_min": 0.065,
+    "rmse_max": 0.105,
+    "rmse_diff_min": 0.026,
+    "score_min": 0.62,
+    "max_gap_ms": 250.0,
+    "window_ms": 1150.0,
+    "hold_ms": 1200.0
+  },
+  "bayesian": {
+    "enabled": true,
+    "hemi_posterior_min": 0.78,
+    "max_spread_deg": 33.0,
+    "transient_ttl_ms": 1100.0,
+    "other_ttl_ms": 700.0,
+    "evidence_ttl_ms": 650.0
+  }
+}
