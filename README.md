@@ -1,5 +1,7 @@
 # stereo-spatial-analyzer
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE) [![Language](https://img.shields.io/badge/language-Python-3776AB)](https://github.com/t17848384-cell/stereo-spatial-analyzer) [![Last commit](https://img.shields.io/github/last-commit/t17848384-cell/stereo-spatial-analyzer)](https://github.com/t17848384-cell/stereo-spatial-analyzer/commits) [![Website](https://img.shields.io/badge/website-yizhiqianxingzhe.me-38d6f5)](https://yizhiqianxingzhe.me)
+
 A lightweight, pure-NumPy Python library for **multi-source stereo/binaural spatial audio decomposition and 360° azimuth localization**.
 
 `stereo-spatial-analyzer` resolves both lateral panning and front/back cone-of-confusion ambiguity from 2-channel audio streams by combining **STFT-DUET time-frequency source separation**, **28-band HRTF cross-spectral & CASA glimpse likelihood matching**, **listener-rotation spherical kinematics**, and **72-azimuth circular Bayesian posterior tracking**.
